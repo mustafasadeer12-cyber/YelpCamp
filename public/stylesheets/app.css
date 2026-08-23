@@ -8,3 +8,7 @@
     height: 300px;
 }
 
+body {
+    display: flex;
+    flex-direction: row;
+}
