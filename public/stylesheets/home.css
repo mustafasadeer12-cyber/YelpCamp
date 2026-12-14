@@ -8,7 +8,7 @@ nav {
     height: 70px;
     position: sticky;
     top: 0;
-    background: white;
+    background: rgb(255, 255, 255);
     z-index: 100;
     padding: 0 24px;
     display: flex;
@@ -17,8 +17,8 @@ nav {
 }
 .lead {
     color: #283618;
-    font-family: "Montserrat", sans-serif;
-    font-weight: 700;
+    font-family: "inter", sans-serif;
+    font-weight: 600;
     font-size:2rem;
 }
 .cover-container {
@@ -33,13 +33,13 @@ nav {
 }
 
 .nav-link {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Outfit;
     padding: 0.25rem;
     font-weight: 700;
     color: rgb(3, 3, 3);
     margin-left: 1rem;
     border-bottom: 0.25rem solid transparent;
-    
+    border: #283618;
 }
 
 .nav-link:hover {
