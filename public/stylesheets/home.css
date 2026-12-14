@@ -33,7 +33,7 @@ nav {
 }
 
 .nav-link {
-    font-family: Outfit;
+    font-family: 'outfit', sans-serif;
     padding: 0.25rem;
     font-weight: 700;
     color: rgb(3, 3, 3);
