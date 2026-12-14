@@ -1,16 +1,39 @@
 body {
     height: 100vh;
     background-color: white;
-    
 
 }
 
+nav {
+    height: 70px;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 100;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.lead {
+    color: #283618;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size:2rem;
+}
 .cover-container {
     max-width: 60vw;
 }
 
 
+.brand-title {
+    color: inherit;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
 .nav-link {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     padding: 0.25rem;
     font-weight: 700;
     color: rgb(3, 3, 3);
@@ -43,3 +66,7 @@ body {
 
 
 
+a {
+    color:inherit;
+    text-decoration: none; 
+}
