@@ -56,6 +56,7 @@ main {
 
 .hero img {
     width: 100%;
+    aspect-ratio: 16 / 10;
     border-radius: 24px;
     object-fit: cover;
 }
@@ -73,11 +74,24 @@ main {
     text-align: left;
 }
 
+/* the color lives here, once: the icon and the hover both read it */
+.card-blue   { --tint: #e3f8f8; }
+.card-pink   { --tint: #fee6e9; }
+.card-yellow { --tint: #fdf2d0; }
+
 .card-box {
     background-color: white;
     border: 1px solid #f0ebe0;
     border-radius: 24px;
     padding: 2.5rem;
+    /* transition lives on the normal state, so it animates in AND out */
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-box:hover {
+    background-color: var(--tint);                /* the card takes the icon's color */
+    transform: translateY(-6px);                  /* lifts up slightly */
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);  /* soft shadow under it */
 }
 
 .card-box h3 {
@@ -102,10 +116,10 @@ main {
     place-items: center;
     border-radius: 16px;
     color: #1c2a35;
+    background-color: var(--tint);
+    transition: background-color 0.3s ease;
 }
-.icon-blue   { background-color: #e3f8f8; }
-.icon-pink   { background-color: #fee6e9; }
-.icon-yellow { background-color: #fdf2d0; }
+.card-box:hover .icon { background-color: white; } /* or the icon would vanish */
 
 /* small screens: one column. Keep this AFTER the grid rules */
 @media (max-width: 992px) {
@@ -222,4 +236,10 @@ footer p { margin: 0; }
     font-weight: 700;
     font-size: 1.25rem;
     color: white;
+}
+
+
+.carousel {
+    border-radius: 24px;
+    overflow: hidden; /* clips the sliding images to the rounded corners */
 }

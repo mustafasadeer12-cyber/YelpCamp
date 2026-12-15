@@ -13,3 +13,5 @@ CREATE NAVBAR:
 Logo
 buttons
 Navbar
+
+section.features>div.card-box*3>div.icon+h3+p

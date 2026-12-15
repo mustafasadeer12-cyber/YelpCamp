@@ -50,27 +50,59 @@
                         <a href="/register" class="cta cta-outline">Create an account</a>
                     </div>
                 </div>
-                <!-- column 2 -->
-                <img src="https://images.unsplash.com/photo-1594495894542-a46cc73e081a?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="travel vehicle">
+                <!-- column 2: slider. The photos live on Cloudinary (YelpCamp/carousel folder) -->
+                <% const heroPhotos = [
+                    { id: 'hero_dfj1gr',   alt: 'Travel vehicle' },
+                    { id: 'hero2_skra2t',  alt: 'Tent by a tree' },
+                    { id: 'hero3_jchc57',  alt: 'Campfire at night' },
+                    { id: 'hero5_bbpsaq',  alt: 'Tent by a view' },
+                    { id: 'hero6_yl3bp0',  alt: 'Travel vehicle' },
+                    { id: 'hero7_ezq73v',  alt: 'Tent' },
+                    { id: 'hero8_v5uurr',  alt: 'Travel vehicle' },
+                    { id: 'hero9_ixbyzp',  alt: 'Travel vehicle' },
+                    { id: 'hero10_kt6vk1', alt: 'Tent by lake' },
+                    { id: 'hero11_mwn1eu', alt: 'Travel vehicle' },
+                ]; %>
+                <!-- data-bs-ride="carousel" = starts sliding automatically -->
+                <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <% heroPhotos.forEach((photo, i) => { %>
+                        <!-- "active" on the FIRST slide only -->
+                        <div class="carousel-item <%= i === 0 ? 'active' : '' %>">
+                            <!-- w_1400 = 1400px wide, q_auto = smart quality, f_auto = best format -->
+                            <img src="https://res.cloudinary.com/dt4dettlr/image/upload/w_1400,q_auto,f_auto/<%= photo.id %>"
+                                alt="<%= photo.alt %>" loading="<%= i === 0 ? 'eager' : 'lazy' %>">
+                        </div>
+                        <% }) %>
+                    </div>
+
+                    <!-- arrows: data-bs-target must match the id above -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
             </section>
 
             <section class="features">
-                <div class="card-box">
-                    <div class="icon icon-blue">
+                <div class="card-box card-blue">
+                    <div class="icon">
                         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
                     </div>
                     <h3>Explore</h3>
                     <p>Browse campgrounds on a map and find spots near the places you love.</p>
                 </div>
-                <div class="card-box">
-                    <div class="icon icon-pink">
+                <div class="card-box card-pink">
+                    <div class="icon">
                         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 19L12 5l9 14zM9.5 19l2.5-7 2.5 7"/></svg>
                     </div>
                     <h3>Share</h3>
                     <p>Add a campground with photos, price and location.</p>
                 </div>
-                <div class="card-box">
-                    <div class="icon icon-yellow">
+                <div class="card-box card-yellow">
+                    <div class="icon">
                         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 5 5.4.7-4 3.8 1 5.5-4.8-2.7L7.2 19l1-5.5-4-3.8 5.4-.7z"/></svg>
                     </div>
                     <h3>Review</h3>
@@ -80,8 +112,7 @@
         </main>
 
 
-
-
+      
         <footer class="mt-auto">
             <span class="footer-brand">YelpCamp</span>
             <p>&copy; 2026 </p>
