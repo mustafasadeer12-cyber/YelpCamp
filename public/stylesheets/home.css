@@ -14,16 +14,40 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    
 }
+
+/* .register {
+    background-color: black;
+    border-radius: 5px;
+    color:white;
+
+} */
+
+
+main {
+    max-width: 60vw;
+    margin:0 auto;
+}
+
+.userbar {
+
+}
+
+#navy {
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 15px 20px -5px;
+    padding: 10px 8%;
+}
+
 .lead {
     color: #283618;
     font-family: "inter", sans-serif;
     font-weight: 600;
     font-size:2rem;
 }
-.cover-container {
+/* .cover-container {
     max-width: 60vw;
-}
+} */
 
 
 .brand-title {
@@ -34,17 +58,19 @@ nav {
 
 .nav-link {
     font-family: 'outfit', sans-serif;
-    padding: 0.25rem;
+    padding: 0.50rem;
     font-weight: 700;
     color: rgb(3, 3, 3);
     margin-left: 1rem;
     border-bottom: 0.25rem solid transparent;
     border: #283618;
+    border-radius: 5px;
 }
 
 .nav-link:hover {
-    color:rgba(255, 255,255, 0.5);
-    border-bottom-color:rgba(255, 255,255, 0.5);
+    color:rgb(255, 255, 255); 
+    background-color: rgb(15, 116, 121);
+    border-radius: 5px;
     transition: background-color 0.3s ease
 }
 
