@@ -92,7 +92,7 @@ const connectSrcUrls = [
     // "https://events.mapbox.com/",
     "https://api.maptiler.com/", // add this
 ];
-const fontSrcUrls = [];
+const fontSrcUrls = ["https://fonts.gstatic.com/"];
 
  imgSrc: [
                 // all your other existing code
