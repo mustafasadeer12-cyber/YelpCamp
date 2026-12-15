@@ -9,7 +9,7 @@ cloudinary.config({
 })
 
 console.log("Cloudinary Name Loaded:", process.env.CLOUDINARY_CLOUD_NAME);
-console.log("Cloudinary Key Loaded:", process.env.CLOUDINARY_KEY);
+
 
 const storage = new CloudinaryStorage({
     cloudinary,
